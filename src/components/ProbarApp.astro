@@ -1,9 +1,8 @@
 ---
-/* Como entrar a la app web. Hay dos redes: mainnet (ya abierta) y testnet en
-   paralelo; cuando salga el selector de red, la tarjeta de testnet pasa de
-   "Muy pronto" a "Disponible" y el paso 2 de Varial explica las dos. Se entra
-   en una PC con Varial o con la app MicoPay del telefono, que firma para la
-   web por WalletConnect. */
+/* Como entrar a la app web. Hay dos redes abiertas en paralelo: mainnet
+   (dinero real) y testnet (para practicar); la red se elige en la app y en la
+   billetera, y tienen que coincidir. Se entra en una PC con Varial o con la
+   app MicoPay del telefono, que firma para la web por WalletConnect. */
 const pasosApp = [
   {
     titulo: 'Elige la app MicoPay',
@@ -25,12 +24,12 @@ const pasos = [
     texto: 'Es una billetera de Stellar para tu navegador. Descárgala solo desde su sitio oficial.',
   },
   {
-    titulo: 'Activa tu cuenta',
-    texto: 'En la red principal, una cuenta nueva necesita un poco de XLM para existir. Envíale XLM desde un exchange u otra billetera, y USDC si vas a cambiarlo por efectivo.',
+    titulo: 'Elige la red y activa tu cuenta',
+    texto: 'Para practicar, elige Testnet en Varial y pide XLM de prueba gratis. Para usar dinero real, quédate en la red principal y envíale XLM desde un exchange u otra billetera, y USDC si vas a cambiarlo por efectivo.',
   },
   {
     titulo: 'Entra a la app',
-    texto: 'Abre la app, toca “Conectar billetera” y aprueba en Varial la firma de inicio de sesión. Esa firma no mueve fondos.',
+    texto: 'Abre la app, elige la misma red que en Varial, toca “Conectar billetera” y aprueba la firma de inicio de sesión. Esa firma no mueve fondos.',
   },
 ];
 ---
@@ -50,7 +49,7 @@ const pasos = [
         <p>Dinero real: cambias USDC por efectivo de verdad. Empieza con montos chicos.</p>
       </div>
       <div class="red">
-        <span class="red-tag">Muy pronto</span>
+        <span class="red-tag red-tag--si">Disponible</span>
         <h3>Red de prueba <span class="red-nom">testnet</span></h3>
         <p>Sin dinero real: recorre la app completa con tokens de prueba antes de usar tu dinero.</p>
       </div>
