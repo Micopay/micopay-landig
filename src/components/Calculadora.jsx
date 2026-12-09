@@ -24,8 +24,8 @@ export default function Calculadora() {
     <div className="cl-card">
       <h3 className="cl-t">Calcula tu ganancia</h3>
       <p className="cl-nota">
-        Proyección ilustrativa — no hay operaciones reales todavía; los números cambian cuando
-        el producto esté en operación.
+        Proyección ilustrativa: tu ganancia real depende de cuántas operaciones hagas y de la
+        tarifa que pongas.
       </p>
 
       <div className="cl-campo">

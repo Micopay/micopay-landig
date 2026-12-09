@@ -1,6 +1,7 @@
 ---
-/* Invitacion a la beta de la app web. Se entra en una PC con Varial o con la
-   app MicoPay del telefono, que firma para la web por WalletConnect. */
+/* Como entrar a la app web, que ya opera en mainnet. Se entra en una PC con
+   Varial o con la app MicoPay del telefono, que firma para la web por
+   WalletConnect. La red de prueba en paralelo se anuncia aqui como proxima. */
 const pasosApp = [
   {
     titulo: 'Elige la app MicoPay',
@@ -19,11 +20,11 @@ const pasosApp = [
 const pasos = [
   {
     titulo: 'Instala Varial',
-    texto: 'Es una billetera de Stellar para tu navegador. Descárgala solo desde su sitio oficial y crea una billetera nueva para estas pruebas.',
+    texto: 'Es una billetera de Stellar para tu navegador. Descárgala solo desde su sitio oficial.',
   },
   {
-    titulo: 'Cambia a Testnet',
-    texto: 'En Varial, elige la red Testnet. Ahí puedes pedir XLM de prueba para activar tu cuenta.',
+    titulo: 'Activa tu cuenta',
+    texto: 'En la red principal, una cuenta nueva necesita un poco de XLM para existir. Envíale XLM desde un exchange u otra billetera, y USDC si vas a cambiarlo por efectivo.',
   },
   {
     titulo: 'Entra a la app',
@@ -33,10 +34,10 @@ const pasos = [
 ---
 <section id="probar" class="probar">
   <div class="container">
-    <span class="cintillo">Ya estamos en pruebas</span>
-    <h2 class="titulo">Prueba MicoPay desde tu computadora</h2>
+    <span class="cintillo">En la red principal</span>
+    <h2 class="titulo">Usa MicoPay desde tu computadora</h2>
     <p class="intro">
-      La app web ya está abierta en red de prueba. Es una beta y puede fallar. Tus comentarios nos ayudan a dejarla lista.
+      La app web ya opera en la red principal de Stellar, con dinero real. Estamos empezando: si algo falla, escríbenos y lo arreglamos.
     </p>
 
     <p class="aviso-tel solo-tel">
@@ -88,8 +89,16 @@ const pasos = [
     <p class="cuidado">
       <span class="ms">shield</span>
       <span>
-        <strong>Usa solo la red de prueba.</strong> No envíes dinero real. Nadie de MicoPay te va a
+        <strong>Aquí se mueve dinero real.</strong> Empieza con montos chicos. Nadie de MicoPay te va a
         pedir tu frase de recuperación: quien te la pida quiere quitarte tus fondos.
+      </span>
+    </p>
+
+    <p class="cuidado">
+      <span class="ms">science</span>
+      <span>
+        <strong>¿Quieres practicar sin dinero real?</strong> Pronto abriremos una red de prueba
+        en paralelo, para conocer la app antes de usarla con tu dinero.
       </span>
     </p>
   </div>
@@ -128,6 +137,7 @@ const pasos = [
   .cuidado { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--gris); max-width: 46em; }
   .cuidado .ms { font-size: 20px; color: var(--naranja); flex-shrink: 0; }
   .cuidado strong { color: var(--tinta); }
+  .cuidado + .cuidado { margin-top: 14px; }
 
   .aviso-tel {
     background: var(--naranja-suave); border: var(--borde); border-radius: var(--r-sm);
